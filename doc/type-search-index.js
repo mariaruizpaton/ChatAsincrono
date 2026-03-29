@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"chatAsincrono","l":"ChatCliente"},{"p":"chatAsincrono","l":"ChatServidor"},{"p":"chatAsincrono","l":"HiloEnvio"},{"p":"chatAsincrono","l":"HiloRecepcion"}];updateSearchResults();
